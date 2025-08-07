@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Image Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 AI Image Generator</h1>
+    <textarea id="promptInput" placeholder="Masukkan deskripsi gambar..."></textarea>
+    <button id="generateBtn">Generate Gambar</button>
+
+    <div id="imageSection" class="hidden">
+      <h2>Hasil Gambar</h2>
+      <img id="generatedImage" src="" alt="AI Generated" />
+      <div class="actions">
+        <button id="saveBtn">Simpan</button>
+        <button id="downloadBtn">Download</button>
+      </div>
+    </div>
+
+    <div id="savedImages">
+      <h3>🖼 Gambar Tersimpan</h3>
+      <div id="imageList"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Hubungi via WhatsApp:</strong> <a href="https://wa.me/6281232026942" target="_blank">wa.me/6281232026942</a></p>
+    <p>© 2025 - Aigeneratorku by Yoga Pangestu</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
